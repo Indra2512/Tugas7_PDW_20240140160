@@ -1,0 +1,51 @@
+body {
+    font-family: sans-serif;
+    background-color: aliceblue;
+    text-align: center;
+    margin: 20px;
+}
+
+.box {
+    background-color: #2880b9;
+    color: white;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+section {
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 8px;
+    background: white;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.pendaftaran, .back {
+    background-color: #2880b9;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.pendaftaran a, .back a {
+    color: white;
+    text-decoration: none;
+}
+
+form {
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: left;
+    padding: 10px;
+}
+
+legend {
+    font-weight: bold;
+    color: #2880b9;
+}

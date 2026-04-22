@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulir Biodata</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="#">
+        <fieldset>
+            <legend>Formulir Data Diri</legend>
+            <p>
+                <label for="nama">Nama Lengkap:</label><br>
+                <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda">
+            </p>
+            <p>
+                <label>Jenis Kelamin:</label><br>
+                <input type="radio" id="l" name="jk" value="Laki-laki"> Laki-laki
+                <input type="radio" id="p" name="jk" value="Perempuan"> Perempuan
+            </p>
+            <p>
+                <label>Bahasa Pemrograman yang Dikuasai:</label><br>
+                <input type="checkbox" name="skill" value="Web"> Web
+                <input type="checkbox" name="skill" value="Mobile"> Mobile
+                <input type="checkbox" name="skill" value="Desktop"> Desktop
+            </p>
+            <p>
+                <label for="kota">Kota Asal:</label><br>
+                <select id="kota" name="kota">
+                    <option value="Semarang">Semarang</option>
+                    <option value="Bandung">Bandung</option>
+                    <option value="Yogyakarta">Yogyakarta</option>
+                </select>
+            </p>
+            <p>
+                <input type="submit" value="Kirim Data">
+            </p>
+        </fieldset>
+    </form>
+    <button class="back"><a href="index.html">Kembali ke Home</a></button>
+</body>
+</html>
